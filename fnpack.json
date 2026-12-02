@@ -7,7 +7,7 @@
     "description": "可乐阅读与 CF 优选 IP 的飞牛 fnOS 应用源。"
   },
   "apps": {
-    "kele": {
+    "kele-reader": {
       "display_name": "可乐阅读",
       "desc": "私有云书架：把 NAS 上的 PDF、EPUB、TXT、AZW3 电子书和漫画集中管理，手机和电脑用浏览器在局域网内打开就能看，阅读进度自动同步到本机，不设文件大小限制。",
       "platform": [
@@ -114,13 +114,13 @@
           "packages": {
             "arm": {
               "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.7-arm64.fpk",
-              "sha256": "4c4e249fa7e9b724b9ef7cd434e675416562cb30265160b13383a03b6724f1e6",
-              "size": 1099639
+              "sha256": "eca34d95b9d5c19f61673801d366993786b3ad3145a84d94b376c279529cd383",
+              "size": 1115614
             },
             "x86": {
               "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.7-x86_64.fpk",
-              "sha256": "04c9437f393f8b24e476188b701a00d89dabb229d8ca5ab1f467d14bcfb54703",
-              "size": 1099627
+              "sha256": "f55467d6c3c33ca3474676bbec3c3550b2c27cad53e0697c07f37db8c4414773",
+              "size": 1115613
             }
           }
         }
@@ -206,17 +206,21 @@
               "size": 3126448
             }
           }
-        }
-      },
-      "1.0.22": {
+        },
+        "1.0.22": {
           "changelog": "在线升级：设置页可检查新版并下载 .fpk；Telegram 与飞书通知：测不到 IP、域名异常、断网（恢复后补发）默认提醒，成功换 IP 与日常测速结果可单独开启；IPv6 优选：测速最优 IPv6 并自动更新 AAAA 记录（可独立开关）；DNS 一次写入同区域前 5 的最优 IP（数量 1–5 可调），IPv6 同理；单包双架构：同一 .fpk 适配 ARM64 与 x86_64，运行时自动选用对应 cfst。",
           "updated_at": "2026-11-25T17:30:00+08:00",
           "os_min_version": "1.0.0",
           "packages": {
             "arm": {
               "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cf-bestip-domain/cf-bestip-domain-1.0.22.fpk",
-              "sha256": "3ca99cf595442866418d173c580fa19e6adf71ef0273f1e779bd87e520b33729",
-              "size": 6363321
+              "sha256": "20f87e5b51614303de078fcdf300f6b7858a4664c226b6b98a8df0db4e705fc1",
+              "size": 6366135
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cf-bestip-domain/cf-bestip-domain-1.0.22.fpk",
+              "sha256": "20f87e5b51614303de078fcdf300f6b7858a4664c226b6b98a8df0db4e705fc1",
+              "size": 6366135
             }
           }
         }
