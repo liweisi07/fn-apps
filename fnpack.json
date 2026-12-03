@@ -9,7 +9,7 @@
   "apps": {
     "kele-reader": {
       "display_name": "可乐阅读",
-      "desc": "私有云书架：把 NAS 上的 PDF、EPUB、TXT、AZW3 电子书和漫画集中管理，手机和电脑用浏览器在局域网内打开就能看，阅读进度自动同步到本机，不设文件大小限制。",
+      "desc": "私有云书架：把 NAS 上的 PDF、EPUB、TXT、AZW3、MOBI、AZW 电子书、漫画和图片文件夹集中管理，手机和电脑用浏览器在局域网内打开就能看，阅读进度自动同步到本机，不设文件大小限制。",
       "platform": [
         "arm",
         "x86"
@@ -121,6 +121,40 @@
               "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.7-x86_64.fpk",
               "sha256": "f55467d6c3c33ca3474676bbec3c3550b2c27cad53e0697c07f37db8c4414773",
               "size": 1115613
+            }
+          }
+        },
+        "1.0.8": {
+          "changelog": "图片文件夹可直接当一本漫画看（JPG/PNG/GIF/WebP 一整个文件夹，文件夹名就是书名，第一张图是封面，按文件名自然排序翻页，进度按页记，支持左右滑动翻页）。",
+          "updated_at": "2026-12-03T16:58:29+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.8-arm64.fpk",
+              "sha256": "aa217114018c34ec14969f7f3731ff8906fb48afe30cc989dee790175e89de59",
+              "size": 1119458
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.8-x86_64.fpk",
+              "sha256": "25e846057cb59b1eb3d4d692c9bf79469f647160cd26e427818973ae8ff58310",
+              "size": 1119459
+            }
+          }
+        },
+        "1.0.9": {
+          "changelog": "设置页书库路径可点开选择（点“浏览…”进存储卷逐层选文件夹，选完自动填进输入框，不用手打路径；打不开的文件夹会提示先在飞牛文件管理里给 kele-reader 账号开读取权限）。",
+          "updated_at": "2026-12-03T16:58:29+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.9-arm64.fpk",
+              "sha256": "3afac00fbb1e9644e723bae5e5cd686ac8d79be3d96e33895c7fccd4d17fca1f",
+              "size": 1121778
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.9-x86_64.fpk",
+              "sha256": "18be011b46b74138bae40a91b12589db222c54eb02df9630dc06f73cf7527da7",
+              "size": 1121762
             }
           }
         }
