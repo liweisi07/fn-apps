@@ -157,6 +157,23 @@
               "size": 1121762
             }
           }
+        },
+        "1.0.10": {
+          "changelog": "底部翻页行：上一页贴最左、下一页贴最右，页码与字号/缩放按钮放中间（原来所有按钮均分宽度，A+ 占了最右边，下一页被挤到中间偏右）。",
+          "updated_at": "2026-12-04T17:16:18+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.10-arm64.fpk",
+              "sha256": "db067cc582dd0d4c0ced5bb818c31152ea90444a35cc0ad655a99a06fe2cafa3",
+              "size": 1122281
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.10-x86_64.fpk",
+              "sha256": "0d305abccafea5f0ec1d3ee74039d086d60fbe7f1f8aad5b97a84ea99f7d93cd",
+              "size": 1122280
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
