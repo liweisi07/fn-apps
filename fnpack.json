@@ -4,7 +4,7 @@
     "name": "可乐的应用源",
     "author": "liweisi07",
     "homepage": "https://github.com/liweisi07/fn-apps",
-    "description": "可乐阅读与 CF 优选 IP 的飞牛 fnOS 应用源。"
+    "description": "可乐阅读、CF 优选 IP 与可乐备忘的飞牛 fnOS 应用源。"
   },
   "apps": {
     "kele-reader": {
@@ -277,6 +277,44 @@
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
+    },
+    "cola-memo": {
+      "display_name": "可乐备忘",
+      "desc": "小而全的备忘录：Markdown 与纯文本笔记直接新建、全文编辑、实时预览；可导入 .md/.txt/.docx/.xlsx，也能把任意笔记导出为 .md/.txt/.docx/.xlsx；笔记存在 NAS 本地，手机和电脑用浏览器在局域网内打开就能记。",
+      "platform": [
+        "arm",
+        "x86"
+      ],
+      "categories": [
+        "工具"
+      ],
+      "icon_url": "./cola-memo/ICON.PNG",
+      "maintainer": "可乐冰",
+      "maintainer_url": "https://cola.dot2.nyc.mn/",
+      "distributor": "可乐冰",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "18092",
+      "releases": {
+        "1.0.0": {
+          "changelog": "首版：笔记列表（搜索、置顶、按修改时间排序）、新建/重命名/删除（删进回收站，可恢复）、Markdown 与纯文本全文编辑、Markdown 实时预览（自研离线渲染器，无外网依赖）、导入 .md/.txt/.docx/.xlsx、导出 .md/.txt/.docx/.xlsx、笔记文件夹可设到 /vol* 存储卷、账号密码登录（默认 admin/admin）、手机优先界面与 PWA。",
+          "updated_at": "2026-12-08T10:32:09+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.0-arm64.fpk",
+              "sha256": "9e7f9a8bc565925ae1854201cafe80c201d34f32287eea9e46c48cd6b0b42569",
+              "size": 42117
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.0-x86_64.fpk",
+              "sha256": "16c84de97a6b9b42117f0e15fa1e2dc81a3f55f8398aa5d8708bb15333ac99bb",
+              "size": 42119
+            }
+          }
+        }
+      }
     }
   }
 }
