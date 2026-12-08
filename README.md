@@ -36,4 +36,4 @@ https://github.com/liweisi07/fn-apps
 
 - 可乐阅读：https://github.com/liweisi07/manyue-reader（私有）
 - CF 优选：https://github.com/liweisi07/cf-bestip-fpk（私有）
-| 可乐备忘 | 1.0.0 | 18092 | 小而全的备忘录：Markdown 与纯文本笔记直接新建、全文编辑、实时预览；可导入 .md/.txt/.docx/.xlsx，也能把任意笔记导出为 .md/.txt/.docx/.xlsx；笔记存在 NAS 本地，手机和电脑用浏览器在局域网内打开就能记。 |
+| 可乐备忘 | 1.0.1 | 18092 | 小而全的备忘录：Markdown 与纯文本笔记直接新建、全文编辑、实时预览；可导入 .md/.txt/.docx/.xlsx，也能把任意笔记导出为 .md/.txt/.docx/.xlsx；笔记存在 NAS 本地，手机和电脑用浏览器在局域网内打开就能记。 |

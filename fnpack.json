@@ -313,6 +313,23 @@
               "size": 42119
             }
           }
+        },
+        "1.0.1": {
+          "changelog": "新增“另存为”：编辑页保存旁边多一个按钮，点开能浏览 NAS 上的文件夹自己选、文件名也能改，默认填好“原标题（副本）”；存的是屏幕上正在改的文字；选的还是笔记文件夹本身，存完直接切到副本继续编；选的是别的文件夹，就只存一份文件过去，原笔记不动；目标文件已存在时会问要不要覆盖。",
+          "updated_at": "2026-12-08T10:55:59+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.1-arm64.fpk",
+              "sha256": "6f55933ab1d43b0b4e2845bb75075fdf8d4af4e1c1844541e88bf7c23ccc906f",
+              "size": 44335
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.1-x86_64.fpk",
+              "sha256": "a6cf8322e1153e9ae569ee1ba70bac73642ccb307fcee8007733792b66125cf9",
+              "size": 44338
+            }
+          }
         }
       }
     }
