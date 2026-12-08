@@ -330,6 +330,23 @@
               "size": 44338
             }
           }
+        },
+        "1.0.2": {
+          "changelog": "修浏览文件夹打不开：有些 NAS 上应用账号没有列出 /vol1 内容的权限，点进存储卷就报 permission。现在报错会说人话，出错也不清空列表；浏览框加手动输入路径，/vol1、@appdata 这类点不进去的目录直接输完整路径、点前往就能进。设置页新增“另存为默认文件夹”，输一次路径存好，以后点另存为默认就是这个文件夹。",
+          "updated_at": "2026-12-08T11:21:40+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.2-arm64.fpk",
+              "sha256": "94f091cefb943093974f99fef8f531979f5c3af1e2191a319619a2cd0d5c9e50",
+              "size": 46368
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/cola-memo/cola-memo-1.0.2-x86_64.fpk",
+              "sha256": "6c625f69768eb748128515770d9a7360bbab78412cabfb60f9b99dfd8018ab85",
+              "size": 46370
+            }
+          }
         }
       }
     }
