@@ -225,6 +225,23 @@
               "size": 1128624
             }
           }
+        },
+        "1.0.14": {
+          "changelog": "HTTPS 设置区加了自己的“保存 HTTPS 设置”按钮，改完端口/证书路径点它就保存，不用再翻到页面上方点书库的保存；后端 /api/settings 改成局部更新，只发 HTTPS 字段时书库路径不再被清空。另修手机上看漫画时竖滑误翻页（滑动翻页现要求横向位移占优才翻，竖滑看长图不再误翻；滑块拖动、双指捏合不再误翻页；滑动后 300ms 内忽略工具栏点击）；底部页码可输入跳转（PDF/TXT/漫画：输页码回车或失焦即跳，越界夹到 1..总页数，非数字忽略；EPUB/AZW3 是连续滚动、没有页码，仍显示已读百分比）。",
+          "updated_at": "2026-12-10T15:47:20+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.14-arm64.fpk",
+              "sha256": "02659e35f9f1de84facbfb49ad6f4faac424a5acbe44f62cb6693e09d2a81303",
+              "size": 1132175
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.14-x86_64.fpk",
+              "sha256": "5791988281d9d4d3da8df5747602a424fa7a777c03471b182c359006c35b6e9c",
+              "size": 1132184
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
