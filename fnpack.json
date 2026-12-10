@@ -191,6 +191,23 @@
               "size": 1124756
             }
           }
+        },
+        "1.0.12": {
+          "changelog": "新增两步验证（TOTP）：设置页“两步验证”点启用，验证器 App 手动输密钥、输 6 位验证码确认后生效；之后登录先过账号密码、再输 6 位验证码。启用时给 10 个一次性恢复码，只显示一次，验证器丢了可用恢复码登录，每码只用一次；验证器与恢复码都丢了可改 config.json 关掉。改密码不影响两步验证。",
+          "updated_at": "2026-12-10T14:23:54+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.12-arm64.fpk",
+              "sha256": "1d0d14273aae7a89ea6d1af430fb45a6b1ea4099faf90a3b902a2d103dce824f",
+              "size": 1127889
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.12-x86_64.fpk",
+              "sha256": "10dd76673122402e974f94c437d3b881f71fd2d59f8726b0e0e43767915d5df8",
+              "size": 1127899
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
