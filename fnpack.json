@@ -174,6 +174,23 @@
               "size": 1122280
             }
           }
+        },
+        "1.0.11": {
+          "changelog": "新增 HTTPS 监听口：局域网内继续用 HTTP 18090，远程可走 HTTPS（默认 18093）。证书用 PEM 格式，默认读应用数据目录 tls/cert.pem + tls/key.pem，设置页“HTTPS（远程访问）”区可改端口与路径、看启用状态；改完重启应用生效，路由器再转一个外部端口到 18093。证书缺失或损坏时只起 HTTP，不影响使用。",
+          "updated_at": "2026-12-10T14:12:03+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.11-arm64.fpk",
+              "sha256": "c2929f8eaab07f5886455b095cbabc031b99f9711074d48fe926939dd12a6a09",
+              "size": 1124744
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.11-x86_64.fpk",
+              "sha256": "3bdb3762dd130ad787e4fe244b0e61c7d1f50d68684440822a98d13399d9ebfa",
+              "size": 1124756
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
