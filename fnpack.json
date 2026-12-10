@@ -242,6 +242,23 @@
               "size": 1132184
             }
           }
+        },
+        "1.0.15": {
+          "changelog": "阅读器顶栏与底栏改成轻触弹出、平时隐藏：打开书默认不显示上下黑边，轻触内容区弹出、再轻触收起，带 250ms 滑入滑出 + 淡入淡出；隐藏时不拦截触摸；轻触判定为单指、500ms 内、横竖位移都小于 10px，滑动翻页与滚动不触发，点按钮/滑块/输入框不触发，没有自动隐藏计时器（输页码时不会被藏起来）；桌面鼠标点按内容区同样切换。",
+          "updated_at": "2026-12-10T16:03:53+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.15-arm64.fpk",
+              "sha256": "2c9d942340998aabd9254ee6f4faa7d821d316d6ace7e583fe993b0406a8445e",
+              "size": 1134567
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.15-x86_64.fpk",
+              "sha256": "356c62ba1f7532911d1fc591b26c620b69637b179107673dfb49fd272ab8882d",
+              "size": 1134592
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
