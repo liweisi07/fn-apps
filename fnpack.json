@@ -208,6 +208,23 @@
               "size": 1127899
             }
           }
+        },
+        "1.0.13": {
+          "changelog": "修 bug：改账号名后，同一登录会话里再改密码总报“当前密码不对”（会话里记的仍是旧账号名）；现改成按配置里的账号名验密码，改名后会话同步，关两步验证那里同一个毛病一起修。改密码新增“确认新密码”，新密码输两遍，两次不一样不保存。",
+          "updated_at": "2026-12-10T14:39:18+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "arm": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.13-arm64.fpk",
+              "sha256": "2f6cc5a27031983241b0d6fc24627514d17b63cec66a066b4bfa209a39551e1e",
+              "size": 1128620
+            },
+            "x86": {
+              "download_url": "https://raw.githubusercontent.com/liweisi07/fn-apps/main/kele/kele-reader-1.0.13-x86_64.fpk",
+              "sha256": "ca6df87ce6ae151e7e69a3baa9265e0c08f8c0daee729358b8004eedc1ee032d",
+              "size": 1128624
+            }
+          }
         }
       },
       "distributor_url": "https://cola.dot2.nyc.mn/"
